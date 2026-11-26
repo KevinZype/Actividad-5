@@ -10,8 +10,8 @@
 
 Ejercicios (`.py` e interfaz `.png`)
 
-- Ejercicio 1 (Ejercicio 8.4 - Nómina): [Código .py](Problemas/Ejercicio_1.py) | [Interfaz .png](Problemas/Ejercicio_1_Interfaz.png)
-- Ejercicio 2 (Ejercicio 8.5 - Hotel): [Código .py](Problemas/Ejercicio_2.py) | [Interfaz .png](Problemas/Ejercicio_2_Interfaz.png)
+- Ejercicio 1 (Ejercicio 8.4): [Código .py](Problemas/Ejercicio_1.py) | [Interfaz .png](Problemas/Ejercicio_1_Interfaz.png)
+- Ejercicio 2 (Ejercicio 8.5): [Código .py](Problemas/Ejercicio_2.py) | [Interfaz .png](Problemas/Ejercicio_2_Interfaz.png)
 
 Diagramas de clase (`.puml` y `.png`)
 
