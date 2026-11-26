@@ -1,0 +1,28 @@
+@startuml Ejercicio 2
+
+class HotelApp {
+  + root: Tk
+  + habitaciones: list<Habitacion>
+  + __init__(root: Tk)
+  + ventana_consultar(): void
+  + ventana_ingreso(habitacion: Habitacion): void
+  + iniciar_salida(): void
+  + ventana_salida(habitacion: Habitacion): void
+}
+
+class Habitacion {
+  + numero: int
+  + precio: int
+  + disponible: bool
+  + fecha_ingreso: date
+  + nombre: str
+  + apellidos: str
+  + documento: str
+  + __init__(numero: int, precio: int)
+  + ocupar(fecha_ingreso: date, nombre: str, apellidos: str, documento: str): void
+  + liberar(): void
+}
+
+HotelApp "1" *-- "10" Habitacion : contiene
+
+@enduml

@@ -1,0 +1,28 @@
+@startuml Ejercicio 1
+
+class NominaApp {
+  + root: Tk
+  + empleados: list<Empleado>
+  + __init__(root: Tk)
+  + ventana_agregar(): void
+  + ventana_calcular(): void
+  + guardar_archivo(): void
+}
+
+class Empleado {
+  + nombre: str
+  + apellidos: str
+  + cargo: str
+  + genero: str
+  + salario_dia: float
+  + dias_trabajados: int
+  + otros_ingresos: float
+  + pagos_salud: float
+  + aporte_pensiones: float
+  + __init__(nombre, apellidos, cargo, genero, salario_dia, dias_trabajados, otros_ingresos, pagos_salud, aporte_pensiones)
+  + sueldo_mensual(): float
+}
+
+NominaApp "1" *-- "0..*" Empleado : gestiona
+
+@enduml
